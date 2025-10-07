@@ -1,0 +1,85 @@
+/* 全局设置 */
+* {
+  font-family: "CaskaydiaCove Nerd Font", "Font Awesome 6 Free", "Font Awesome 6 Free Solid";
+  font-weight: bold;
+  font-size: 16px;
+  color: #dcdfe1;
+}
+
+/* Waybar 主容器 */
+#waybar {
+  background-color: rgba(0, 0, 0, 0.1); /* 微弱背景 */
+  border: none;
+  box-shadow: none;
+}
+
+/* 所有模块统一风格 */
+#workspaces,
+#window,
+#tray,
+#clock,
+#custom-power,
+#network,
+#custom-lock,
+#custom-reboot,
+#bluetooth,
+#battery,
+#pulseaudio,
+#backlight,
+#custom-temperature,
+#memory,
+#cpu {
+  background-color: rgba(29, 31, 46, 0.15); /* 统一 faint 背景 */
+  padding: 4px 6px;
+  margin: 6px;
+  border-radius: 10px;
+  border: none;
+}
+
+/* 工作区按钮激活状态 */
+#workspaces button.active {
+  background-color: #8d919df8; /* 高亮色 */
+  color: #ffffff;
+  padding: 2px 8px;
+  margin: 0 2px;
+  border-radius: 10px;
+}
+
+/* 工作区按钮未激活状态 */
+#workspaces button {
+  background-color: rgba(255, 255, 255, 0.05); /* 非激活 faint 背景 */
+  border: none;
+  color: #888888;
+  padding: 2px 8px;
+  margin: 0 2px;
+  font-weight: bold;
+}
+
+/* 鼠标悬停效果 */
+#bluetooth:hover,
+#network:hover,
+#backlight:hover,
+#battery:hover,
+#pulseaudio:hover,
+#custom-temperature:hover,
+#memory:hover,
+#cpu:hover,
+#clock:hover,
+#custom-lock:hover,
+#custom-reboot:hover,
+#custom-power:hover,
+#window:hover {
+  background-color: rgba(0, 140, 255, 0.1); /* faint hover */
+}
+
+/* 特殊状态 */
+#custom-temperature.critical,
+#pulseaudio.muted {
+  color: #FF0000;
+  padding-top: 0;
+}
+
+#window {
+  font-weight: 500;
+  font-style: italic;
+}
